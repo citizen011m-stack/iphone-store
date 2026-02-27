@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Store | متجر الآيفون الأول</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-bar">
+            <h1 class="logo animate__animated animate__fadeInRight">IPHONE <span>STORE</span></h1>
+            <nav class="desktop-nav">
+                <a href="#products-list">الأجهزة</a>
+                <a href="#about">عن المتجر</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+            <button class="cart-trigger" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span>السلة</span> (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <section class="hero animate__animated animate__fadeIn">
+        <div class="container">
+            <h2 class="animate__animated animate__backInDown">عالم الآيفون بين يديك</h2>
+            <p class="animate__animated animate__fadeInUp animate__delay-1s">أحدث إصدارات Apple بضمان محلي وأفضل الأسعار في مصر</p>
+            <a href="#products-list" class="cta-btn animate__animated animate__pulse animate__infinite">تسوق الآن</a>
+        </div>
+    </section>
+
+    <main class="container" id="products-list">
+        <h2 class="section-title">أحدث المنتجات</h2>
+        <div class="products-grid">
+            </div>
+    </main>
+
+    <section id="about" class="about-section container">
+        <div class="section-title"><h2>حول iPhone Store</h2></div>
+        <div class="about-card animate__animated animate__fadeIn">
+            <p>نحن في <strong>iPhone Store</strong> متخصصون في تقديم أحدث أجهزة أبل الأصلية. كطالب إدارة أعمال، ندرك أهمية القيمة مقابل السعر، ولذلك نسعى لتقديم أفضل العروض مع ضمان الجودة العالية وخدمة ما بعد البيع المميزة.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section container">
+        <div class="section-title"><h2>تواصل معنا</h2></div>
+        <div class="contact-grid">
+            <div class="contact-card animate__animated animate__zoomIn">
+                <i class="fas fa-phone-alt"></i>
+                <h3>اتصل بنا</h3>
+                <p>0123456789</p>
+            </div>
+            <div class="contact-card animate__animated animate__zoomIn animate__delay-1s">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>موقعنا</h3>
+                <p>القاهرة، مصر</p>
+            </div>
+            <div class="contact-card animate__animated animate__zoomIn animate__delay-2s">
+                <i class="fas fa-envelope"></i>
+                <h3>البريد الإلكتروني</h3>
+                <p>support@iphonestore.com</p>
+            </div>
+        </div>
+    </section>
+
+    <aside id="cart-sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h3>حقيبة التسوق</h3>
+            <button class="close-btn" onclick="toggleCart()">✖</button>
+        </div>
+        <div id="cart-items" class="cart-body"></div>
+        <div class="sidebar-footer">
+            <div class="total-info">
+                <span>الإجمالي:</span>
+                <strong><span id="cart-total">0</span> جنيه</strong>
+            </div>
+            <button class="checkout-btn">تأكيد الطلب</button>
+        </div>
+    </aside>
+
+    <div id="overlay" class="overlay" onclick="toggleCart()"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
